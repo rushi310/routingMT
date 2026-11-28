@@ -7,7 +7,7 @@ import { Itodo } from "../../shared/models/todo.model";
 })
 export class TodoService {
 
-  private apiUrl = 'http://localhost:5000/api/todos';
+  private apiUrl = 'https://backend-184i.onrender.com/api/todos';
 
   constructor(private http: HttpClient) {}
 

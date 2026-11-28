@@ -1,0 +1,54 @@
+<div class="container">
+    
+    <div class="header">
+
+        <h2>My Todo Dashboard</h2>
+
+        <button mat-raised-button color="primary" (click)="onAdd()">
+            Add Todo
+        </button>
+
+    </div>
+    
+    <div *ngIf="loading">
+        Loading todos...
+    </div>
+
+    <div *ngIf="errorMessage">
+        {{ errorMessage }}
+    </div>
+
+    <div *ngIf="!loading && !errorMessage">
+
+        <div *ngIf="todoArr.length === 0">
+            No todos available.
+        </div>
+
+        <div class="row g-3">
+            <div class="col-12 col-md-6 col-lg-4" *ngFor="let todo of todoArr">
+
+                <div class="todo-card h-100 d-flex flex-column">
+
+                    <h3>{{ todo.title }}</h3>
+
+                    <p>
+                        Completed:
+                        {{ todo.completed ? 'Yes' : 'No' }}
+                    </p>
+
+                    <div class="d-flex gap-2 mt-auto">
+                        <button mat-raised-button color="primary" (click)="onEdit(todo)">
+                            Edit
+                        </button>
+                        <button mat-raised-button color="warn" (click)="onDelete(todo)">
+                            Remove
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>

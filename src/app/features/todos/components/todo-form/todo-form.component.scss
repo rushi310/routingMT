@@ -1,0 +1,31 @@
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+
+  &:focus {
+    border-color: #3f51b5;
+  }
+}
+
+.error {
+  display: block;
+  color: #d32f2f;
+  margin-top: 5px;
+}
+
+mat-dialog-content {
+  min-width: 320px;
+}
